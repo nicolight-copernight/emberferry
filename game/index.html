@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERFERRY — llevá el amanecer a tres pueblos</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #14102a; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Emberferry: arrastrá para volar, tocá la campana para aire que sube, pasá por los aros verdes que te jalan y te dan luz, pasá bajo sobre tres pueblos para dejarles luz y aterrizá en la pista del lago siguiendo la flecha grande."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

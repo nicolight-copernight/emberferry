@@ -1,0 +1,11 @@
+# Secrets and credentials — never commit these.
+.env
+.env.*
+wallet.json
+*.key
+*.pem
+*credentials*
+*secret*
+id_rsa*
+node_modules/
+out/
